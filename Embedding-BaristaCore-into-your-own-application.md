@@ -72,7 +72,7 @@ using (var rt = baristaRuntimeFactory.CreateRuntime())
 {
   using (var ctx = rt.CreateContext())
   {
-    var result = ctx.EvaluateModule("import kilroy from 'MyModule' export default kilroy + ' today.';");
+    var result = ctx.EvaluateModule("import kilroy from 'MyModule'; export default kilroy + ' today.';");
     Console.WriteLine(result.ToString());
   }
 }
