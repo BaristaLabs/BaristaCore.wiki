@@ -1,4 +1,4 @@
-There are times where providing a scripting capability within an application is needed, the BaristaCore.Common NuGet package is perfect for these use cases.
+There are times where providing a scripting capability within an application is needed, the BaristaLabs.BaristaCore.Common NuGet package is perfect for these use cases.
 
 To use BaristaCore in a console application:
 ---
@@ -7,7 +7,9 @@ Create a new .Net Standard or Framework >4.6.1 console application.
 In the package manager console add required Packages:
 
 ```
-Install-Package Microsoft.Extensions.DependencyInjection BaristaLabs.BaristaCore.ChakraCore BaristaLabs.BaristaCore.Common 
+Install-Package Microsoft.Extensions.DependencyInjection
+Install-Package BaristaLabs.BaristaCore.ChakraCore
+Install-Package BaristaLabs.BaristaCore.Common 
 ```
 
 Initialize DI and use BaristaCore!
