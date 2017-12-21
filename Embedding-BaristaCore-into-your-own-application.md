@@ -38,11 +38,42 @@ using (var rt = baristaRuntimeFactory.CreateRuntime())
 
 You can pass JavaScript strings to EvaluateModule and they will be evaluated in a sandboxed JavaScript environment.
 
+Providing Native .Net functionality to your Barista Scripts
+---
 If you'd like to expose your own native .Net Core functionality to your scripts, start by adding a class that implements IModuleLoader and register an IBaristaModuleLoader that can locate your class.
 
 For instance:
 
+Create a class that implements IBaristaModule
+``` C#
+public class MyModule : IBaristaModule
+{
+  public string Name => "My";
+
+  public string Description => "My Awesome Module";
+
+  public Task<object> ExportDefault(BaristaContext context, BaristaModuleRecord referencingModule)
+  {
+    return Task.FromResult<object>("Kilroy was here");
+  }
+}
 ```
+
+Register it with an IBaristaModuleLoader
+``` C#
 var moduleLoader = new InMemoryModuleLoader();
 serviceCollection.AddSingleton<IBaristaModuleLoader>(moduleLoader);
+```
+
+And now you can use your module from Barista Scripts
+
+``` C#
+using (var rt = baristaRuntimeFactory.CreateRuntime())
+{
+  using (var ctx = rt.CreateContext())
+  {
+    var result = ctx.EvaluateModule("import kilroy from 'MyModule' export default kilroy + ' today.';");
+    Console.WriteLine(result.ToString());
+  }
+}
 ```
