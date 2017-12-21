@@ -80,3 +80,5 @@ using (var rt = baristaRuntimeFactory.CreateRuntime())
   }
 }
 ```
+
+There are a number of built-in implementations of IBaristaModule and IBaristaModuleLoader, but feel free to create your own! 
