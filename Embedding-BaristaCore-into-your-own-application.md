@@ -62,6 +62,7 @@ public class MyModule : IBaristaModule
 Register it with an IBaristaModuleLoader
 ``` C#
 var moduleLoader = new InMemoryModuleLoader();
+moduleLoader.RegisterModule(new MyModule());
 serviceCollection.AddSingleton<IBaristaModuleLoader>(moduleLoader);
 ```
 
