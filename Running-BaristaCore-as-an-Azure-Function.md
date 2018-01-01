@@ -1,0 +1,3 @@
+There are plenty of reasons for minimizing devops, and that includes the physical deployment of bits to Cloud providers. By leveraging BaristaCore through Azure Functions, we can provide runtime scripting capability while minimizing deployments.
+
+Coming soon...
