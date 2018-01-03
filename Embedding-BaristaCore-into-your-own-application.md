@@ -7,9 +7,7 @@ Create a new .Net Standard or Framework >4.6.1 console application.
 In the package manager console add required Packages:
 
 ```
-Install-Package Microsoft.Extensions.DependencyInjection
-Install-Package BaristaLabs.BaristaCore.ChakraCore
-Install-Package BaristaLabs.BaristaCore.Common 
+Install-Package BaristaCore
 ```
 
 Initialize DI and use BaristaCore!
