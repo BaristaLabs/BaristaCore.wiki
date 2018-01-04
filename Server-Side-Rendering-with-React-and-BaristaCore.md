@@ -31,6 +31,6 @@ using (ctx.Scope())
 {
     var response = ctx.EvaluateTypeScriptModule<JsString>(script, true);
 
-    //"<h1>Hello, James Bond!</h1>
+    //<h1>Hello, James Bond!</h1>
 }
 ```
