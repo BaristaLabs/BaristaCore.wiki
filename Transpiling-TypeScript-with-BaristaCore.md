@@ -85,7 +85,6 @@ export default ReactDOMServer.renderToStaticMarkup(result);
 
 using (var rt = baristaRuntimeFactory.CreateRuntime())
 using (var ctx = rt.CreateContext())
-using (ctx.Scope())
 {
      var response = ctx.EvaluateTypeScriptModule(script, true);
      Assert.Equal("<h1>Hello, James Bond!</h1>", response.ToString());
