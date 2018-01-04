@@ -31,6 +31,6 @@ Currently included:
 
 
 ##### Coming Soon:
-EPPlus - Create Excel Documents on the fly
-ChromeDevTools - Interact with a running browser instance through the Chrome Dev Tools protocol.
-Html2Pdf - Use ChromeDevTools to generate high-fidelity conversions from Html to PDF
+ - EPPlus - Create Excel Documents on the fly
+ - ChromeDevTools - Interact with a running browser instance through the Chrome Dev Tools protocol.
+ - Html2Pdf - Use ChromeDevTools to generate high-fidelity conversions from Html to PDF
