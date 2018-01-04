@@ -27,13 +27,11 @@ var provider = serviceCollection.BuildServiceProvider();
 var baristaRuntimeFactory = provider.GetRequiredService<IBaristaRuntimeFactory>();
 
 using (var rt = baristaRuntimeFactory.CreateRuntime())
+using (var ctx = rt.CreateContext())
 {
-  using (var ctx = rt.CreateContext())
-  {
-    var result = ctx.EvaluateModule("export default 6*7");
-    Console.WriteLine(result.ToString());
-    //42
-  }
+  var result = ctx.EvaluateModule("export default 6*7");
+  Console.WriteLine(result.ToString());
+  //42
 }
 ```
 
@@ -71,13 +69,11 @@ And now you can use your module from Barista Scripts
 
 ``` C#
 using (var rt = baristaRuntimeFactory.CreateRuntime())
+using (var ctx = rt.CreateContext())
 {
-  using (var ctx = rt.CreateContext())
-  {
-    var result = ctx.EvaluateModule("import kilroy from 'MyModule'; export default kilroy + ' today.';");
-    Console.WriteLine(result.ToString());
-    //Kilroy was here today.
-  }
+  var result = ctx.EvaluateModule("import kilroy from 'MyModule'; export default kilroy + ' today.';");
+  Console.WriteLine(result.ToString());
+  //Kilroy was here today.
 }
 ```
 
