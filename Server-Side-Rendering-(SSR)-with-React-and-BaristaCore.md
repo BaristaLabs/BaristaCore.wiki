@@ -29,8 +29,8 @@ using (var rt = runtimeFactory.CreateRuntime())
 using (var ctx = rt.CreateContext())
 using (ctx.Scope())
 {
-    var response = ctx.EvaluateTypeScriptModule<JsString>(script, true);
-
-    //<h1>Hello, James Bond!</h1>
+  var response = ctx.EvaluateTypeScriptModule<JsString>(script, true);
+  Console.Writeline(response.ToString());
+  //<h1>Hello, James Bond!</h1>
 }
 ```
