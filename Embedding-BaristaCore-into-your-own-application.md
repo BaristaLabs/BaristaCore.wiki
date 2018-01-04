@@ -1,4 +1,4 @@
-There are times where providing a scripting capability within an application is needed, the BaristaLabs.BaristaCore.Common NuGet package is perfect for these use cases.
+There are times where providing a scripting capability within an application is needed, the BaristaCore NuGet package is perfect for these use cases.
 
 To use BaristaCore in a console application:
 ---
