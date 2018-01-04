@@ -27,7 +27,6 @@ var runtimeFactory = GetRuntimeFactory();
 
 using (var rt = runtimeFactory.CreateRuntime())
 using (var ctx = rt.CreateContext())
-using (ctx.Scope())
 {
   var response = ctx.EvaluateTypeScriptModule<JsString>(script, true);
   Console.Writeline(response.ToString());
