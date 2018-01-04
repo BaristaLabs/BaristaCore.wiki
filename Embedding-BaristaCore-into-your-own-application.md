@@ -48,7 +48,7 @@ Create a class that implements IBaristaModule
 ``` C#
 public class MyModule : IBaristaModule
 {
-  public string Name => "My";
+  public string Name => "MyModule";
 
   public string Description => "My Awesome Module";
 
@@ -75,6 +75,7 @@ using (var rt = baristaRuntimeFactory.CreateRuntime())
   {
     var result = ctx.EvaluateModule("import kilroy from 'MyModule'; export default kilroy + ' today.';");
     Console.WriteLine(result.ToString());
+    //Kilroy was here today.
   }
 }
 ```
