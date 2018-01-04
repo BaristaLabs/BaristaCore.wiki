@@ -42,19 +42,28 @@ Types can be directly exported as well and are converted to JavaScript prototype
 This probably deserves a whole entire section on the conversion process. However, for right now:
 
 Classes => JS Constructor Function
+
 Static Properties => properties defined on the constructor 
+
 Static Methods => functions defined on the constructor
+
 Static Events => adds static addEventListener/removeEventListener/removeAllEventListeners on the constructor
 
 Instance Properties -> properties defined on the prototype
+
 Methods => functions defined on the prototype
+
 Events => adds static addEventListener/removeEventListener/removeAllEventListeners to the prototype.
+
 
 Classes marked as IEnumerable expose a [[Symbol.iterator]] property on the prototype as described in the JavaScript [iteration protocol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols)
 
 A number of attributes control the conversion process:
+
 [BaristaIgnore] => ignore the property/method/event
+
 [BaristaProperty(string name, enumerable, configurable, writable)] => define the name and how the property is exposed.
+
 
 
 The two mentioned techniques can be combined for maximum effect. See the fetch module for an example of this.
