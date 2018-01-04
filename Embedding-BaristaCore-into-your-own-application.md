@@ -32,6 +32,7 @@ using (var rt = baristaRuntimeFactory.CreateRuntime())
   {
     var result = ctx.EvaluateModule("export default 6*7");
     Console.WriteLine(result.ToString());
+    //42
   }
 }
 ```
