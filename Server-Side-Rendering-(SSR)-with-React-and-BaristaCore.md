@@ -1,4 +1,4 @@
-BaristaCore supports server-side rendering of TSx/JSx files as it is able to transpile via TypeScript and use React, ReactDOM and ReactDOMServer.
+BaristaCore supports server-side rendering with TSx/JSx files as it is able to transpile via TypeScript and use React, ReactDOM and ReactDOMServer.
 
 For example:
 ``` C#
