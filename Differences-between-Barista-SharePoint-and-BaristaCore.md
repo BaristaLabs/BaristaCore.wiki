@@ -1,0 +1,4 @@
+ - Underlying JavaScript engine, Jurassic, replaced with ChakraCore - enabling really fast JavaScript and ESNext language features.
+ - require(xxx) 'bundles' replaced with standard modules (import/export, dynamic imports)
+ - &c= query string has been replaced in favor of &Barista-Code-Url
+ - Executing code dynamically through query/header/form has been removed - code must be sourced
