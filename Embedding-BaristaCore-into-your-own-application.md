@@ -51,9 +51,9 @@ public class MyModule : IBaristaModule
 
   public string Description => "My Awesome Module";
 
-  public Task<object> ExportDefault(BaristaContext context, BaristaModuleRecord referencingModule)
+  public JsValue ExportDefault(BaristaContext context, BaristaModuleRecord referencingModule)
   {
-    return Task.FromResult<object>("Kilroy was here");
+    return context.CreateString("Kilroy was here");
   }
 }
 ```
