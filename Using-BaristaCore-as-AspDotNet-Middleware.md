@@ -1,0 +1,1 @@
+BaristaCore ships with AspNetCore middleware that allows an existing web app to expose run-time scripting functionality. 
