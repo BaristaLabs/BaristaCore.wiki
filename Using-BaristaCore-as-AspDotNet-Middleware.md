@@ -5,7 +5,7 @@ To use BaristaCore middleware in a Web Application:
 1) Add the NuGet BaristaCore ASP.Net Core package
 
 ```
-$ Install-Package BaristaCore.AspNetCore
+Install-Package BaristaCore.AspNetCore
 ```
 
 2) Within startup.cs, register the BaristaCore DI and Middleware, for instance:
