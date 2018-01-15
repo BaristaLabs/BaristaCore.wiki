@@ -1,11 +1,11 @@
 
 Core Functionality:
   - [X] Barista as WebAPI Middleware
-    - [ ] Support configuring endpoint url
-    - [ ] Configurable output formatters
-    - [ ] Configurable Source File Providers (ISourceFileProvider)
-	- [ ] Auto-Response marshalling based on result object type (ArrayBuffer/DataView = raw response)
-	- [ ] Re-implementation of X- Header behavior (instancing, language, code location)
+    - [X] Support configuring endpoint url
+    - [ ] ~~Configurable output formatters~~
+    - [ ] ~~Configurable Source File Providers (ISourceFileProvider)~~
+    - [X] Auto-Response marshalling based on result object type (ArrayBuffer/DataView = raw response)
+    - [X] Re-implementation of X- Header behavior (instancing, language, code location)
   - [X] .Net Core Support
   - [X] Use ChakraCore as the JavaScript Engine
     - [X] Enables ECMAScript 6+ support (classes, arrow functions, etc), and beyond.
@@ -19,11 +19,11 @@ Core Functionality:
   - [X] Cross-Platform Support
     - [X] Provide Pre-built ChakraCore.dll binaries for 3 platforms
     - [X] Provide an automatic way for the .dll to be specified.
-  - [ ] High-Level Object Model around ChakraCore
-  - [ ] Automatic TypeScript transpilation
+  - [X] High-Level Object Model around ChakraCore
+  - [X] Automatic TypeScript transpilation
   - [ ] Built-in Swagger/Apiary API mocks, ability to implement.
   - [ ] Provide for WASM support, allowing *any* front-end language to be used (so long as there's a WASM compiler)
-	- [ ] Have Fiddle provide automatic WASM compilation for a variety of languages.
+  - [ ] Have Fiddle provide automatic WASM compilation for a variety of languages.
 
 New Services:
  - [ ] Define 'apps' as logical containers of files
@@ -38,7 +38,7 @@ New Services:
  - [ ] Support multi-tenancy in cloud environments. (https://xxx/{user}/{app}/???)
 
 Bundle re-implmentation
- - [ ] http/request
+ - [X] fetch
  - [ ] SharePoint
  - [ ] Lucene
  - [ ] Azure
@@ -49,8 +49,8 @@ Bundle re-implmentation
  - [ ] ...
 
 New extensibility support:
- - [ ] ISourceFileProvider Allows implementations of external stores to be used
-   - require(...) now supports webpack-like syntax to use external file stores for instance:
+ - [X] IModuleLoader Allows implementations of external stores to be used
+   - import now supports webpack-like syntax to use external file stores for instance:
    ``` javascript
    const foo = require('github:myrepo!'/foo.js);
    ```
