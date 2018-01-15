@@ -29,7 +29,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env)
 }
 ```
 
-At this point, any request to http://<yoursite>/api/barista/{*path} will be routed through the barista middleware. Using the GitHub raw content url as a BaseUrl, any path supplied will be fetched from Github, and if JavaScript, TypeScript, tsx or jsx, will be evaluated through Barista.
+At this point, any request to http://\<yoursite\>/api/barista/{*path} will be routed through the barista middleware. Using the GitHub raw content url as a BaseUrl, any path supplied will be fetched from Github, and if JavaScript, TypeScript, tsx or jsx, will be evaluated through Barista.
 
 For instance,
 http://<yoursite>/api/barista/BaristaLabs/curly-octo-umbrella/master/jamesbond.tsx
