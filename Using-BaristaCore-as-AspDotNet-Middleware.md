@@ -2,7 +2,7 @@ BaristaCore ships with AspNetCore middleware that allows an existing web app to 
 
 To use BaristaCore middleware in a Web Application:
 
-1) Add the NuGet BaristaCore package.
+1) Add the NuGet BaristaCore package along with the BaristaCore.AspNetCore package.
 
 2) Within startup.cs, register the BaristaCore DI and Middleware, for instance:
 ``` C#
