@@ -43,7 +43,7 @@ If you'd like to expose your own native .Net Core functionality to your scripts,
 
 For instance:
 
-Create a class that implements IBaristaModule
+Create a class that implements IBaristaModule and is decorated with the BaristaModule attribute.
 ``` C#
 [BaristaModule("my-module", "My Awesome Module")]
 public class MyModule : IBaristaModule
