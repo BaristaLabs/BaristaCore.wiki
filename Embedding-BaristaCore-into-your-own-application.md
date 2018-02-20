@@ -45,12 +45,9 @@ For instance:
 
 Create a class that implements IBaristaModule
 ``` C#
+[BaristaModule("my-module", "My Awesome Module")]
 public class MyModule : IBaristaModule
 {
-  public string Name => "MyModule";
-
-  public string Description => "My Awesome Module";
-
   public JsValue ExportDefault(BaristaContext context, BaristaModuleRecord referencingModule)
   {
     return context.CreateString("Kilroy was here");
@@ -71,7 +68,7 @@ And now you can use your module from Barista Scripts
 using (var rt = baristaRuntimeFactory.CreateRuntime())
 using (var ctx = rt.CreateContext())
 {
-  var result = ctx.EvaluateModule("import kilroy from 'MyModule'; export default kilroy + ' today.';");
+  var result = ctx.EvaluateModule("import kilroy from 'my-module'; export default kilroy + ' today.';");
   Console.WriteLine(result.ToString());
   //Kilroy was here today.
 }
