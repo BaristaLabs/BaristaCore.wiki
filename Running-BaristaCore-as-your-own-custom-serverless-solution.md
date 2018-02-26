@@ -7,3 +7,6 @@ BaristaCore continues this paradigm, but instead of being locked into the server
 Best of all, BaristaCore allows you to define the components that make up the stack. For instance, if your company or environment uses a particular logging framework, it's easy to integrate into BaristaCore. Additionally, if you have existing legacy .net code, you can expose it usually without any change.
 
 This transforms the traditional serverless paradigm into one that lets you have the flexibility to control exactly what serverless means to your organization, but still provide developers the ease of focusing on the task at hand.
+
+
+TODO: Indicate an architecture that shows BaristaCore running in containers on AWS EC2 that allows for seamless horizontal scaling.
